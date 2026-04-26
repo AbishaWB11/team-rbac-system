@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.input {
+  @apply border p-2 rounded w-full;
+}
+
+.btn-green {
+  @apply bg-emerald-500 text-white px-4 rounded;
+}
+
+.btn-blue {
+  @apply bg-blue-600 text-white px-4 py-2 rounded;
+}
+
+.btn-dark {
+  @apply bg-black text-white px-4 py-2 rounded;
+}
